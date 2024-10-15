@@ -1,6 +1,7 @@
-# xPSDesiredStateConfiguration Module
- 
-- [Home](Home)
+﻿[Home](Home)
+
+### General
+
 - [xArchive](xArchive)
 - [xDSCWebService](xDSCWebService)
 - [xEnvironment](xEnvironment)
@@ -23,3 +24,11 @@
 - [xWindowsOptionalFeatureSet](xWindowsOptionalFeatureSet)
 - [xWindowsPackageCab](xWindowsPackageCab)
 - [xWindowsProcess](xWindowsProcess)
+
+### Commands
+
+- [Publish-DscModuleAndMof](Publish-DscModuleAndMof)
+- [Publish-ModulesAndChecksum](Publish-ModulesAndChecksum)
+- [Publish-ModuleToPullServer](Publish-ModuleToPullServer)
+- [Publish-MofsInSource](Publish-MofsInSource)
+- [Publish-MofToPullServer](Publish-MofToPullServer)
