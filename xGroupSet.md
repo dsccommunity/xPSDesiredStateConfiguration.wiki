@@ -1,5 +1,3 @@
-# xGroupSet
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
@@ -91,4 +89,6 @@ Configuration xGroupSet_AddMembersConfig
     }
 }
 ```
+
+
 

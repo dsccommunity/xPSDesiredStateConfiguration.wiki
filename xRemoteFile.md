@@ -1,20 +1,18 @@
-# xRemoteFile
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **DestinationPath** | Key | String | Path under which downloaded or copied file should be accessible after operation. | |
 | **Uri** | Required | String | URI of the file which should be downloaded. It must be a HTTP, HTTPS or FILE resource. | |
-| **UserAgent** | Write | String | User agent for the web request. | |
-| **Headers** | Write | MSFT_KeyValuePair[] | Headers of the web request. | |
-| **Credential** | Write | PSCredential | Specifies credential of a user which has permissions to send the request. | |
-| **MatchSource** | Write | Boolean | Determines whether the remote file should be re-downloaded if file in the DestinationPath was modified locally. The default value is true. | |
-| **ChecksumType** | Write | String | Specifies the algorithm used to calculate the checksum of the file. | `None`, `SHA1`, `SHA256`, `SHA384`, `SHA512`, `MACTripleDES`, `MD5`, `RIPEMD160` |
 | **Checksum** | Write | String | Specifies the expected checksum value of downloaded file. | |
-| **TimeoutSec** | Write | UInt32 | Specifies how long the request can be pending before it times out. | |
+| **ChecksumType** | Write | String | Specifies the algorithm used to calculate the checksum of the file. | `None`, `SHA1`, `SHA256`, `SHA384`, `SHA512`, `MACTripleDES`, `MD5`, `RIPEMD160` |
+| **Credential** | Write | PSCredential | Specifies credential of a user which has permissions to send the request. | |
+| **Headers** | Write | MSFT_KeyValuePair[] | Headers of the web request. | |
+| **MatchSource** | Write | Boolean | Determines whether the remote file should be re-downloaded if file in the DestinationPath was modified locally. The default value is true. | |
 | **Proxy** | Write | String | Uses a proxy server for the request, rather than connecting directly to the Internet resource. Should be the URI of a network proxy server (e.g 'http://10.20.30.1'). | |
 | **ProxyCredential** | Write | PSCredential | Specifies a user account that has permission to use the proxy server that is specified by the Proxy parameter. | |
+| **TimeoutSec** | Write | UInt32 | Specifies how long the request can be pending before it times out. | |
+| **UserAgent** | Write | String | User agent for the web request. | |
 | **Ensure** | Read | String | Returns whether the destination path exists on the machine. | `Present`, `Absent` |
 
 ## Description
@@ -304,4 +302,6 @@ Configuration xRemoteFile_DownloadFileWithChecksum_Config
     }
 }
 ```
+
+
 

@@ -1,5 +1,3 @@
-# xPackage
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
@@ -7,29 +5,29 @@
 | **Name** | Key | String | The name of the package to be added or removed. | |
 | **ProductId** | Key | String | The identifying number used to uniquely identify this package. | |
 | **Path** | Required | String | The path, URL or UNC path to the package. | |
-| **Ensure** | Write | String | Indicates whether to Ensure that the package is 'Present' or 'Absent'. Defaults to 'Present'. | `Present`, `Absent` |
 | **Arguments** | Write | String | The arguments to be passed to the package during addition or removal. When installing MSI packages, the '/quiet' and '/norestart' arguments are automatically applied. | |
+| **CreateCheckRegValue** | Write | Boolean | Specifies if a registry value should be created when the packages is installed. | |
 | **Credential** | Write | PSCredential | The credentials to be used for mounting the UNC path (if applicable). | |
-| **ReturnCode** | Write | UInt32Array[] | The list of possible valid return codes for this install or removal. | |
-| **LogPath** | Write | String | The path to log the output of the MSI or EXE. | |
+| **Ensure** | Write | String | Indicates whether to Ensure that the package is 'Present' or 'Absent'. Defaults to 'Present'. | `Present`, `Absent` |
 | **FileHash** | Write | String | The expected hash value of the file found in the Path location. | |
 | **HashAlgorithm** | Write | String | The algorithm used to generate the FileHash value. Defaults to 'SHA256'. | `SHA1`, `SHA256`, `SHA384`, `SHA512`, `MD5`, `RIPEMD160` |
-| **SignerSubject** | Write | String | The subject that must match the signer certificate of the digital signature. Wildcards are allowed. | |
-| **SignerThumbprint** | Write | String | The certificate thumbprint which must match the signer certificate of the digital signature. | |
-| **ServerCertificateValidationCallback** | Write | String | PowerShell code used to validate SSL certificates of HTTPS url assigned to Path. | |
+| **IgnoreReboot** | Write | Boolean | Ignore a pending reboot if requested by package installation. The default value is $false and DSC will try to reboot the system. | |
 | **InstalledCheckRegHive** | Write | String | The hive in which to create the registry key. Defaults to 'LocalMachine'. | `LocalMachine`, `CurrentUser` |
 | **InstalledCheckRegKey** | Write | String | The registry key to validate the package is installed. | |
-| **InstalledCheckRegValueName** | Write | String | The registry value name to validate the package is installed. | |
 | **InstalledCheckRegValueData** | Write | String | The registry value to validate the package is installed. | |
-| **CreateCheckRegValue** | Write | Boolean | Specifies if a registry value should be created when the packages is installed. | |
-| **IgnoreReboot** | Write | Boolean | Ignore a pending reboot if requested by package installation. The default value is $false and DSC will try to reboot the system. | |
+| **InstalledCheckRegValueName** | Write | String | The registry value name to validate the package is installed. | |
+| **LogPath** | Write | String | The path to log the output of the MSI or EXE. | |
+| **ReturnCode** | Write | UInt32Array[] | The list of possible valid return codes for this install or removal. | |
 | **RunAsCredential** | Write | PSCredential | The credentials under which to run the installation. | |
+| **ServerCertificateValidationCallback** | Write | String | PowerShell code used to validate SSL certificates of HTTPS url assigned to Path. | |
+| **SignerSubject** | Write | String | The subject that must match the signer certificate of the digital signature. Wildcards are allowed. | |
+| **SignerThumbprint** | Write | String | The certificate thumbprint which must match the signer certificate of the digital signature. | |
+| **Installed** | Read | Boolean | Whether the identified package is installed. | |
+| **InstalledOn** | Read | String | The date that the identified package was last serviced or its install date, whichever is later. | |
 | **PackageDescription** | Read | String | The description of the identified package. | |
 | **Publisher** | Read | String | The publisher for the identified package. | |
-| **InstalledOn** | Read | String | The date that the identified package was last serviced or its install date, whichever is later. | |
 | **Size** | Read | UInt32 | The size of the identified package. | |
 | **Version** | Read | String | The version number of the identified package. | |
-| **Installed** | Read | Boolean | Whether the identified package is installed. | |
 
 ## Description
 
@@ -379,4 +377,6 @@ Configuration xPackage_InstallMsiUsingProductId_Config
     }
 }
 ```
+
+
 

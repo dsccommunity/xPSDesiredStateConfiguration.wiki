@@ -1,23 +1,21 @@
-# xWindowsProcess
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Path** | Key | String | The full path or file name to the process executable to start or stop. | |
 | **Arguments** | Key | String | A string of arguments to pass to the process executable. Pass in an empty string if no arguments are needed. | |
+| **Path** | Key | String | The full path or file name to the process executable to start or stop. | |
 | **Credential** | Write | PSCredential | The credential to run the process under. | |
 | **Ensure** | Write | String | Indicates whether the process is present (running) or absent (not running). | `Present`, `Absent` |
-| **StandardOutputPath** | Write | String | The path to write the standard output stream to. | |
 | **StandardErrorPath** | Write | String | The path to write the standard error stream to. | |
 | **StandardInputPath** | Write | String | The path to receive standard input from. | |
+| **StandardOutputPath** | Write | String | The path to write the standard output stream to. | |
 | **WorkingDirectory** | Write | String | The directory to run the processes under. | |
-| **PagedMemorySize** | Read | UInt64 | The amount of paged memory, in bytes, allocated for the process. | |
-| **NonPagedMemorySize** | Read | UInt64 | The amount of nonpaged memory, in bytes, allocated for the process. | |
-| **VirtualMemorySize** | Read | UInt64 | The amount of virtual memory, in bytes, allocated for the process. | |
 | **HandleCount** | Read | SInt32 | The number of handles opened by the process. | |
-| **ProcessId** | Read | SInt32 | The unique identifier of the process. | |
+| **NonPagedMemorySize** | Read | UInt64 | The amount of nonpaged memory, in bytes, allocated for the process. | |
+| **PagedMemorySize** | Read | UInt64 | The amount of paged memory, in bytes, allocated for the process. | |
 | **ProcessCount** | Read | SInt32 | The number of instances of the given process that are currently running. | |
+| **ProcessId** | Read | SInt32 | The unique identifier of the process. | |
+| **VirtualMemorySize** | Read | UInt64 | The amount of virtual memory, in bytes, allocated for the process. | |
 
 ## Description
 
@@ -311,4 +309,6 @@ Configuration xWindowsProcess_StopProcessUnderUser_Config
 
 
 ```
+
+
 

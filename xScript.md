@@ -1,5 +1,3 @@
-# xScript
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
@@ -97,4 +95,6 @@ Configuration xScript_WatchFileContent_Config {
     }
 }
 ```
+
+
 

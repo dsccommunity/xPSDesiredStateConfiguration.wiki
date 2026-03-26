@@ -1,15 +1,13 @@
-# xWindowsOptionalFeature
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Name** | Key | String | The name of the Windows optional feature to enable or disable. | |
 | **Ensure** | Write | String | Specifies whether the feature should be enabled or disabled. To enable the feature, set this property to Present. To disable the feature, set the property to Absent. The default value is Present. | `Present`, `Absent` |
-| **RemoveFilesOnDisable** | Write | Boolean | Specifies that all files associated with the feature should be removed if the feature is being disabled. | |
-| **NoWindowsUpdateCheck** | Write | Boolean | Specifies whether or not DISM contacts Windows Update (WU) when searching for the source files to enable the feature. If $true, DISM will not contact WU. | |
 | **LogLevel** | Write | String | The maximum output level to show in the log. Accepted values are: ErrorsOnly (only errors are logged), ErrorsAndWarning (errors and warnings are logged), and ErrorsAndWarningAndInformation (errors, warnings, and debug information are logged). | `ErrorsOnly`, `ErrorsAndWarning`, `ErrorsAndWarningAndInformation` |
 | **LogPath** | Write | String | The path to the log file to log this operation. There is no default value, but if not set, the log will appear at %WINDIR%\Logs\Dism\dism.log. | |
+| **NoWindowsUpdateCheck** | Write | Boolean | Specifies whether or not DISM contacts Windows Update (WU) when searching for the source files to enable the feature. If $true, DISM will not contact WU. | |
+| **RemoveFilesOnDisable** | Write | Boolean | Specifies that all files associated with the feature should be removed if the feature is being disabled. | |
 | **CustomProperties** | Read | StringArray[] | The custom properties retrieved from the Windows optional feature as an array of strings. | |
 | **Description** | Read | String | The description retrieved from the Windows optional feature. | |
 | **DisplayName** | Read | String | The display name retrieved from the Windows optional feature. | |
@@ -138,4 +136,6 @@ Configuration xWindowsOptionalFeature_Disable_Config
     }
 }
 ```
+
+
 

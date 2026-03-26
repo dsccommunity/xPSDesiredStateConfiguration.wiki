@@ -1,13 +1,16 @@
-# xWindowsOptionalFeatureSet
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Name** | Required | System.String[] | The names of the Windows optional features to enable or disable. | |
-| **Ensure** | Required | System.String | Specifies whether the features should be enabled or disabled.<br/><br/>To enable a set of features, set this property to Present.<br/>To disable a set of features, set this property to Absent. | `Present`, `Absent` |
-| **RemoveFilesOnDisable** | Write | System.Boolean | Specifies whether or not to remove all files associated with the features when they are disabled. | |
-| **NoWindowsUpdateCheck** | Write | System.Boolean | Specifies whether or not DISM should contact Windows Update (WU) when searching for the source files to restore Windows optional features on an online image. | |
+| **Ensure** | Required | System.String | Specifies whether the features should be enabled or disabled.
+
+To enable a set of features, set this property to Present.
+To disable a set of features, set this property to Absent. | `Present`, `Absent` |
+| **RemoveFilesOnDisable** | Write | System.Boolean | Specifies whether or not to remove all files associated with the features when they are
+disabled. | |
+| **NoWindowsUpdateCheck** | Write | System.Boolean | Specifies whether or not DISM should contact Windows Update (WU) when searching for the
+source files to restore Windows optional features on an online image. | |
 | **LogPath** | Write | System.String | The file path to which to log the opertation. | |
 | **LogLevel** | Write | System.String | The level of detail to include in the log. | `ErrorsOnly`, `ErrorsAndWarning`, `ErrorsAndWarningAndInformation` |
 
@@ -156,4 +159,6 @@ Configuration xWindowsOptionalFeatureSet_Disable_Config
     }
 }
 ```
+
+
 

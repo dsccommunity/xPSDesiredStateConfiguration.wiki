@@ -1,16 +1,14 @@
-# xGroup
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **GroupName** | Key | String | The name of the group to create, modify, or remove. | |
-| **Ensure** | Write | String | Indicates if the group should exist or not. | `Present`, `Absent` |
-| **Description** | Write | String | The description the group should have. | |
-| **Members** | Write | StringArray[] | The members the group should have. This property will replace all the current group members with the specified members. Members should be specified as strings in the format of their domain qualified name, UPN ,distinguished name or username (for local machine accounts). Using either the MembersToExclude or MembersToInclude properties in the same configuration as this property will generate an error. | |
-| **MembersToInclude** | Write | StringArray[] | The members the group should include. This property will only add members to a group. Members should be specified as strings in the format of their domain qualified name, UPN ,distinguished name or username (for local machine accounts). Using the Members property in the same configuration as this property will generate an error. | |
-| **MembersToExclude** | Write | StringArray[] | The members the group should exclude. This property will only remove members from a group. Members should be specified as strings in the format of their domain qualified name, UPN ,distinguished name or username (for local machine accounts). Using the Members property in the same configuration as this property will generate an error. | |
 | **Credential** | Write | PSCredential | A credential to resolve non-local group members. | |
+| **Description** | Write | String | The description the group should have. | |
+| **Ensure** | Write | String | Indicates if the group should exist or not. | `Present`, `Absent` |
+| **Members** | Write | StringArray[] | The members the group should have. This property will replace all the current group members with the specified members. Members should be specified as strings in the format of their domain qualified name, UPN ,distinguished name or username (for local machine accounts). Using either the MembersToExclude or MembersToInclude properties in the same configuration as this property will generate an error. | |
+| **MembersToExclude** | Write | StringArray[] | The members the group should exclude. This property will only remove members from a group. Members should be specified as strings in the format of their domain qualified name, UPN ,distinguished name or username (for local machine accounts). Using the Members property in the same configuration as this property will generate an error. | |
+| **MembersToInclude** | Write | StringArray[] | The members the group should include. This property will only add members to a group. Members should be specified as strings in the format of their domain qualified name, UPN ,distinguished name or username (for local machine accounts). Using the Members property in the same configuration as this property will generate an error. | |
 
 ## Description
 
@@ -171,4 +169,6 @@ Configuration xGroup_SetMembersConfig
     }
 }
 ```
+
+
 

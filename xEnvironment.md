@@ -1,14 +1,12 @@
-# xEnvironment
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Name** | Key | String | The name of the environment variable for which you want to ensure a specific state. | |
-| **Value** | Write | String | The desired value for the environment variable. The default value is an empty string which either indicates that the variable should be removed entirely or that the value does not matter when testing its existence. Multiple entries can be entered and separated by semicolons. | |
 | **Ensure** | Write | String | Specifies if the environment variable should exist. | `Present`, `Absent` |
 | **Path** | Write | Boolean | Indicates whether or not the environment variable is a path variable. If the variable being configured is a path variable, the value provided will be appended to or removed from the existing value, otherwise the existing value will be replaced by the new value. When configured as a Path variable, multiple entries separated by semicolons are ensured to be either present or absent without affecting other Path entries. | |
 | **Target** | Write | StringArray[] | Indicates the target where the environment variable should be set. | `Process`, `Machine` |
+| **Value** | Write | String | The desired value for the environment variable. The default value is an empty string which either indicates that the variable should be removed entirely or that the value does not matter when testing its existence. Multiple entries can be entered and separated by semicolons. | |
 
 ## Description
 
@@ -329,4 +327,6 @@ Configuration xEnvironment_RemoveVariable_Config
     }
 }
 ```
+
+
 

@@ -1,6 +1,14 @@
 ﻿[Home](Home)
 
-### General
+### Commands
+
+- [Publish-DscModuleAndMof](Publish‑DscModuleAndMof)
+- [Publish-ModulesAndChecksum](Publish‑ModulesAndChecksum)
+- [Publish-ModuleToPullServer](Publish‑ModuleToPullServer)
+- [Publish-MofsInSource](Publish‑MofsInSource)
+- [Publish-MofToPullServer](Publish‑MofToPullServer)
+
+### Resources
 
 - [xArchive](xArchive)
 - [xDSCWebService](xDSCWebService)
@@ -24,11 +32,3 @@
 - [xWindowsOptionalFeatureSet](xWindowsOptionalFeatureSet)
 - [xWindowsPackageCab](xWindowsPackageCab)
 - [xWindowsProcess](xWindowsProcess)
-
-### Commands
-
-- [Publish-DscModuleAndMof](Publish-DscModuleAndMof)
-- [Publish-ModulesAndChecksum](Publish-ModulesAndChecksum)
-- [Publish-ModuleToPullServer](Publish-ModuleToPullServer)
-- [Publish-MofsInSource](Publish-MofsInSource)
-- [Publish-MofToPullServer](Publish-MofToPullServer)

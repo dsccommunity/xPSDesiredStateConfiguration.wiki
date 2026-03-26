@@ -1,22 +1,20 @@
-# xService
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Name** | Key | String | Indicates the service name. Note that sometimes this is different from the display name. You can get a list of the services and their current state with the Get-Service cmdlet. | |
-| **Ensure** | Write | String | Ensures that the service is present or absent. Defaults to Present. | `Present`, `Absent` |
-| **Path** | Write | String | The path to the service executable file. Required when creating a service. The user account specified by BuiltInAccount or Credential must have access to this path in order to start the service. | |
-| **StartupType** | Write | String | Indicates the startup type for the service. If StartupType is 'Disabled' and Service is not installed the resource will complete as being DSC compliant. | `Automatic`, `Manual`, `Disabled` |
-| **State** | Write | String | Indicates the state you want to ensure for the service. Defaults to 'Running'. | `Running`, `Stopped`, `Ignore` |
 | **BuiltInAccount** | Write | String | The built-in account the service should start under. Cannot be specified at the same time as Credential or GroupManagedServiceAccount. The user account specified by this property must have access to the service executable path defined by Path in order to start the service. | `LocalSystem`, `LocalService`, `NetworkService` |
-| **GroupManagedServiceAccount** | Write | String | The Group Managed Service Account the service should start under. Cannot be specified at the same time as Credential or BuiltinAccount. The user account specified by this property must have access to the service executable path defined by Path in order to start the service. When specified in a DOMAIN\User$ form, remember to also input the trailing dollar sign. | |
 | **Credential** | Write | PSCredential | The credential of the user account the service should start under. Cannot be specified at the same time as BuiltInAccount or GroupManagedServiceAccount. The user specified by this credential will automatically be granted the Log on as a Service right. The user account specified by this property must have access to the service executable path defined by Path in order to start the service. | |
+| **Dependencies** | Write | StringArray[] | An array of strings indicating the names of the dependencies of the service. | |
+| **Description** | Write | String | The description of the service. | |
 | **DesktopInteract** | Write | Boolean | Indicates whether or not the service should be able to communicate with a window on the desktop. Must be false for services not running as LocalSystem. The default value is False. | |
 | **DisplayName** | Write | String | The display name of the service. | |
-| **Description** | Write | String | The description of the service. | |
-| **Dependencies** | Write | StringArray[] | An array of strings indicating the names of the dependencies of the service. | |
+| **Ensure** | Write | String | Ensures that the service is present or absent. Defaults to Present. | `Present`, `Absent` |
+| **GroupManagedServiceAccount** | Write | String | The Group Managed Service Account the service should start under. Cannot be specified at the same time as Credential or BuiltinAccount. The user account specified by this property must have access to the service executable path defined by Path in order to start the service. When specified in a DOMAIN\User$ form, remember to also input the trailing dollar sign. | |
+| **Path** | Write | String | The path to the service executable file. Required when creating a service. The user account specified by BuiltInAccount or Credential must have access to this path in order to start the service. | |
 | **StartupTimeout** | Write | UInt32 | The time to wait for the service to start in milliseconds. Defaults to 30000 (30 seconds). | |
+| **StartupType** | Write | String | Indicates the startup type for the service. If StartupType is 'Disabled' and Service is not installed the resource will complete as being DSC compliant. | `Automatic`, `Manual`, `Disabled` |
+| **State** | Write | String | Indicates the state you want to ensure for the service. Defaults to 'Running'. | `Running`, `Stopped`, `Ignore` |
 | **TerminateTimeout** | Write | UInt32 | The time to wait for the service to stop in milliseconds. Defaults to 30000 (30 seconds). | |
 
 ## Description
@@ -292,4 +290,6 @@ Configuration xService_UpdateStartupTypeIgnoreState_Config
 
 
 ```
+
+
 

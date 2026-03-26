@@ -1,5 +1,3 @@
-# xWindowsFeatureSet
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
@@ -149,4 +147,6 @@ Configuration xWindowsFeatureSet_RemoveFeatures_Config
     }
 }
 ```
+
+
 

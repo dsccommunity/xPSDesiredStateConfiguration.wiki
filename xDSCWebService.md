@@ -1,10 +1,9 @@
-# xDSCWebService
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **EndpointName** | Key | String | Prefix of the WCF SVC file. | |
+| **UseSecurityBestPractices** | Required | Boolean | This property will ensure that the Pull Server is created with the most secure practices. | |
 | **AcceptSelfSignedCertificates** | Write | Boolean | Specifies is self-signed certs will be accepted for client authentication. | |
 | **ApplicationPoolName** | Write | String | The IIS Application Pool to use for the Pull Server. If not specified a pool with name 'PSWS' will be created. | |
 | **CertificateSubject** | Write | String | The subject of the Certificate in CERT:\LocalMachine\MY\ for Pull Server. | |
@@ -23,7 +22,6 @@
 | **SqlConnectionString** | Write | String | The connection string to use to connect to the SQL server backend database. Required if SqlProvider is true. | |
 | **SqlProvider** | Write | Boolean | Enable DSC Pull Server to use SQL server as the backend database. | |
 | **State** | Write | String | Specifies the state of the DSC Web Service. | `Started`, `Stopped` |
-| **UseSecurityBestPractices** | Required | Boolean | This property will ensure that the Pull Server is created with the most secure practices. | |
 | **DSCServerUrl** | Read | String | The URL of the DSC Pull Server. | |
 
 ## Description
@@ -718,4 +716,6 @@ configuration xDscWebService_Removal_Config
     }
 }
 ```
+
+
 

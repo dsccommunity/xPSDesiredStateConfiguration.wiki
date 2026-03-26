@@ -1,18 +1,16 @@
-# xUser
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **UserName** | Key | String | Indicates the account name for which you want to ensure a specific state. | |
+| **Description** | Write | String | Indicates the description you want to use for the user account. | |
+| **Disabled** | Write | Boolean | Indicates if the account is enabled. Set this property to $true to ensure that this account is disabled, and set it to $false to ensure that it is enabled. Defaults to $false. | |
 | **Ensure** | Write | String | Specified if the user account is present or absent. | `Present`, `Absent` |
 | **FullName** | Write | String | The full name of the user account. | |
-| **Description** | Write | String | Indicates the description you want to use for the user account. | |
 | **Password** | Write | PSCredential | Indicates the password you want to use for this account. | |
-| **Disabled** | Write | Boolean | Indicates if the account is enabled. Set this property to $true to ensure that this account is disabled, and set it to $false to ensure that it is enabled. Defaults to $false. | |
-| **PasswordNeverExpires** | Write | Boolean | Indicates if the password will expire. To ensure that the password for this account will never expire, set this property to $true, and set it to $false if the password will expire. | |
-| **PasswordChangeRequired** | Write | Boolean | Indicates if the user must change the password at the next sign in. Set this property to $true if the user must change the password. | |
 | **PasswordChangeNotAllowed** | Write | Boolean | Indicates if the user can change the password. Set this property to $true to ensure that the user cannot change the password, and set it to $false to allow the user to change the password. | |
+| **PasswordChangeRequired** | Write | Boolean | Indicates if the user must change the password at the next sign in. Set this property to $true if the user must change the password. | |
+| **PasswordNeverExpires** | Write | Boolean | Indicates if the password will expire. To ensure that the password for this account will never expire, set this property to $true, and set it to $false if the password will expire. | |
 
 ## Description
 
@@ -216,4 +214,6 @@ Configuration xUser_RemoveUser_Config
     }
 }
 ```
+
+
 

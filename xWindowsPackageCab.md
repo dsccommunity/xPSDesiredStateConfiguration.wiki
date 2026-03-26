@@ -1,5 +1,3 @@
-# xWindowsPackageCab
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
@@ -96,4 +94,6 @@ Configuration xWindowsPackageCab_InstallPackage_Config
     }
 }
 ```
+
+
 

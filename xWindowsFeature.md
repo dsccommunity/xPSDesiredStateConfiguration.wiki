@@ -1,13 +1,11 @@
-# xWindowsFeature
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Name** | Key | String | Indicates the name of the role or feature that you want to ensure is added or removed. This is the same as the Name property from the Get-WindowsFeature cmdlet, and not the display name of the role or feature. | |
+| **Credential** | Write | PSCredential | Indicates the credential to use to add or remove the role or feature if needed. | |
 | **Ensure** | Write | String | Specifies whether the feature should be installed (Present) or uninstalled (Absent). Defaults to 'Present'. | `Present`, `Absent` |
 | **IncludeAllSubFeature** | Write | Boolean | Set this property to $true to ensure the state of all required subfeatures with the state of the feature you specify with the Name property. The default value is $false. | |
-| **Credential** | Write | PSCredential | Indicates the credential to use to add or remove the role or feature if needed. | |
 | **LogPath** | Write | String | Indicates the path to a log file to log the operation. If not specified, the default log path will be used (%WINDIR%\logs\ServerManager.log). | |
 | **DisplayName** | Read | String | The display name of the retrieved role or feature. | |
 
@@ -256,4 +254,6 @@ Configuration xWindowsFeature_RemoveFeature_Config
 }
 
 ```
+
+
 

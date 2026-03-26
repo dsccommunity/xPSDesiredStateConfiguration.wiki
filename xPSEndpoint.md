@@ -1,15 +1,13 @@
-# xPSEndpoint
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Name** | Key | String | Specifies the name of the session configuration. | |
+| **AccessMode** | Write | String | Enables and disables the session configuration and determines whether it can be used for remote or local sessions on the computer. The default value is 'Remote'. | `Local`, `Remote`, `Disabled` |
 | **Ensure** | Write | String | Indicates if the session configuration should exist. The default value is 'Present'. | `Present`, `Absent` |
-| **StartupScript** | Write | String | Specifies the startup script for the configuration. Enter the fully qualified path of a Windows PowerShell script. | |
 | **RunAsCredential** | Write | PSCredential | Specifies the credential for commands of this session configuration. By default, commands run with the permissions of the current user. | |
 | **SecurityDescriptorSDDL** | Write | String | Specifies the Security Descriptor Definition Language (SDDL) string for the configuration. This string determines the permissions that are required to use the new session configuration. To use a session configuration in a session, users must have at least Execute(Invoke) permission for the configuration. | |
-| **AccessMode** | Write | String | Enables and disables the session configuration and determines whether it can be used for remote or local sessions on the computer. The default value is 'Remote'. | `Local`, `Remote`, `Disabled` |
+| **StartupScript** | Write | String | Specifies the startup script for the configuration. Enter the fully qualified path of a Windows PowerShell script. | |
 
 ## Description
 
@@ -254,4 +252,6 @@ Configuration xPSEndpoint_Remove_Config
     }
 }
 ```
+
+
 

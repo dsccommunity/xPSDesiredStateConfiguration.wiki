@@ -1,6 +1,6 @@
 # Welcome to the xPSDesiredStateConfiguration wiki
 
-<sup>*xPSDesiredStateConfiguration v9.2.1*</sup>
+<sup>*xPSDesiredStateConfiguration v9.2.2-preview0001*</sup>
 
 Here you will find all the information you need to make use of the xPSDesiredStateConfiguration
 DSC resources, including details of the resources that are available, current
